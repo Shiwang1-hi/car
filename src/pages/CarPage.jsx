@@ -1,6 +1,6 @@
 import React from 'react'
 import Navbar from '../components/Navbar'
-import Cars from '../components/cars'
+import Cars from '../components/Cars'
 import Footer from'../components/Footer'
 
 const CarPage = () => {

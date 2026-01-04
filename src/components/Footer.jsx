@@ -97,11 +97,11 @@ const Footer = () => {
               </li>
               <li className={styles.contactItem}>
                 <FaPhone className={styles.contactIcon} />
-                <span>+91 9264632993</span>
+                <span>+91 0000000000</span>
               </li>
               <li className={styles.contactItem}>
                 <FaEnvelope className={styles.contactIcon} />
-                <span>info@hexagonservice.com</span>
+                <span>Karzone@gmail.com</span>
               </li>
             </ul>
 
